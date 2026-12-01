@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ff_primary">#1E40AF</color>
+    <color name="ff_primary_dark">#1E3A8A</color>
+    <color name="ff_primary_container">#DBEAFE</color>
+    <color name="ff_on_primary">#FFFFFF</color>
+    <color name="ff_secondary">#D97706</color>
+    <color name="ff_secondary_container">#FEF3C7</color>
+    <color name="ff_surface">#FFFFFF</color>
+    <color name="ff_surface_variant">#F1F5F9</color>
+    <color name="ff_background">#F8FAFC</color>
+    <color name="ff_text_primary">#0F172A</color>
+    <color name="ff_text_secondary">#475569</color>
+    <color name="ff_outline">#E2E8F0</color>
+    <color name="ff_success">#059669</color>
+    <color name="ff_success_container">#D1FAE5</color>
+    <color name="ff_warning">#B45309</color>
+    <color name="ff_warning_container">#FEF3C7</color>
+    <color name="ff_danger">#DC2626</color>
+    <color name="ff_danger_container">#FEE2E2</color>
+</resources>
