@@ -1,0 +1,10 @@
+{
+  "format": "pocketgamepad-profile",
+  "version": 1,
+  "name": "Sample - WASD + Jump",
+  "controls": [
+    { "id": "stick1", "type": "STICK", "label": "L", "cx": 0.16, "cy": 0.68, "size": 0.38, "axisPair": 0, "deadZone": 0.12, "sensitivity": 1.0, "range": 1.0, "opacity": 0.7 },
+    { "id": "btnjump", "type": "BUTTON", "label": "Jump", "cx": 0.88, "cy": 0.76, "size": 0.2, "shape": "CIRCLE", "actions": ["K:32"], "mode": "HOLD", "color": -16711936 },
+    { "id": "btnfire", "type": "BUTTON", "label": "Fire", "cx": 0.9, "cy": 0.3, "size": 0.18, "shape": "ROUNDED", "aspect": 1.5, "actions": ["M:L"], "mode": "TURBO", "turboMs": 120 }
+  ]
+}
