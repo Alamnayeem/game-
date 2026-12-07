@@ -20,11 +20,11 @@ public sealed class InputInjector : IDisposable
     readonly HashSet<ushort> _heldKeys = new();
     readonly HashSet<byte> _heldMouse = new();
     readonly short[] _axis = new short[4];
-    readonly Timer _mouseTimer;
+    readonly System.Threading.Timer _mouseTimer;
     public double MouseSensitivity { get; set; } = 14.0; // pixels per 8 ms tick at full deflection
     public double StickThreshold { get; set; } = 0.35;
 
-    public InputInjector() { _mouseTimer = new Timer(_ => PumpRightStick(), null, 8, 8); }
+    public InputInjector() { _mouseTimer = new System.Threading.Timer(_ => PumpRightStick(), null, 8, 8); }
 
     static bool IsExtended(ushort vk) => (vk >= 0x21 && vk <= 0x28) || vk == 0x2D || vk == 0x2E || vk == 0x6F || vk == 0xA3 || vk == 0xA5;
 
